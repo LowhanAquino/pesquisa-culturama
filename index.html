@@ -40,7 +40,8 @@
                 <small id="phoneHelp">Preencha com 11 dígitos no formato: DDD + número sem espaços ou hifen.</small>
                 <br>
                 <label for="image">Upload de Foto</label>
-                <input type="file" id="image" accept="image/*" name="userImage">
+                <input type="file" id="image" accept="image/*" name="userImage" aria-describedby="imageHelp">
+                <small id="imageHelp">Envie uma foto no formato PNG ou JPEG</small>
 
 
 </fieldset> 
@@ -171,8 +172,8 @@
 
         
 
-                <button type="submit">Enviar</button>
-                <button type="reset">Limpar</button>
+                <button type="submit" aria-label="Enviar dados do formulário">Enviar</button>
+                <button type="reset" aria-label="Limpar dados formulário">Limpar</button>
                
              </form>
         </section>
